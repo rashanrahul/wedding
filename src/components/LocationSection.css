@@ -1,0 +1,104 @@
+
+.location-section {
+  width: 100%;
+  padding: 90px 24px 0;
+  background: linear-gradient(180deg, #f5e8d2 0%, #ede0c8 100%);
+  text-align: center;
+  color: #55483d;
+}
+
+.location-heading p {
+  color: #b89560;
+  font-size: 10px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin: 0 0 12px;
+}
+
+.location-heading h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(28px, 5vw, 42px);
+  font-weight: 400;
+  font-style: italic;
+  margin: 0 0 10px;
+  color: #6f5638;
+  text-shadow: 0 2px 16px #d4af7520;
+}
+
+.location-heading span {
+  color: #d4af75;
+  font-size: 20px;
+  display: block;
+  margin-bottom: 30px;
+}
+
+.location-details {
+  margin: 0 auto 40px;
+  max-width: 520px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.location-details > div {
+  color: #b89560;
+  margin-bottom: 8px;
+}
+
+.location-details h3 {
+  font-family: Georgia, serif;
+  font-size: clamp(20px, 4vw, 26px);
+  font-weight: 400;
+  font-style: italic;
+  margin: 0;
+  color: #6f5638;
+}
+
+.location-details p {
+  color: #8a7460;
+  font-size: 13px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+.directions-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 16px;
+  padding: 14px 30px;
+  background: linear-gradient(135deg, #c6a16d, #9a7040);
+  color: white;
+  text-decoration: none;
+  font-family: Georgia, serif;
+  font-size: 11px;
+  letter-spacing: 2px;
+  border-radius: 40px;
+  box-shadow: 0 8px 24px #80613d25;
+  transition: transform 0.25s, box-shadow 0.25s, background 0.25s;
+}
+.directions-button:hover {
+  background: linear-gradient(135deg, #b08a58, #7a5530);
+  box-shadow: 0 12px 32px #80613d35;
+}
+
+.location-map {
+  width: 100%;
+  height: 400px;
+  margin-top: 0;
+  box-shadow: 0 -8px 40px #80613d14;
+}
+
+.location-map iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+@media (max-width: 600px) {
+  .location-section { padding: 65px 16px 0; }
+  .location-map     { height: 300px; }
+}

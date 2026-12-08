@@ -1,0 +1,47 @@
+
+.language-switcher {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1000;
+  display: flex;
+  gap: 5px;
+  padding: 5px;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid #d6bd8a;
+  border-radius: 30px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.language-switcher button {
+  border: none;
+  background: transparent;
+  color: #806b4b;
+  padding: 8px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.language-switcher button.active {
+  background: #b89a62;
+  color: white;
+}
+
+.language-switcher button:hover {
+  background: #e9ddc7;
+  color: #594323;
+}
+
+.language-switcher button.active:hover {
+  background: #a88950;
+  color: white;
+}
+
+@media (max-width: 480px) {
+  .language-switcher {
+    top: 12px;
+    right: 12px;
+  }
+}

@@ -1,0 +1,248 @@
+.envelope-container {
+  position: relative;
+  isolation: isolate;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 105px 20px 70px;
+  overflow: hidden;
+  perspective: 1400px;
+  background:
+    radial-gradient(ellipse at 50% 30%, #fffefa 0, #fbf3e8 50%, #eadcc8 100%);
+}
+
+.envelope-container::before,
+.envelope-container::after {
+  position: absolute;
+  z-index: -1;
+  color: #c3a36f;
+  opacity: 0.26;
+  font-size: clamp(150px, 30vw, 320px);
+  line-height: 1;
+  pointer-events: none;
+}
+
+.envelope-container::before {
+  content: "❀";
+  top: 3%;
+  left: -7%;
+  transform: rotate(-24deg);
+}
+
+.envelope-container::after {
+  content: "❀";
+  right: -7%;
+  bottom: 1%;
+  transform: rotate(22deg);
+}
+
+.envelope-heading {
+  margin-bottom: 42px;
+  color: #80684f;
+  text-align: center;
+}
+
+.envelope-heading p {
+  margin: 0 0 12px;
+  color: #aa8759;
+  font-size: 10px;
+  letter-spacing: 0.34em;
+}
+
+.envelope-heading h1 {
+  margin: 0 0 14px;
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 6vw, 48px);
+  font-weight: normal;
+  font-style: italic;
+}
+
+.envelope-heading span {
+  color: #c6a16b;
+}
+
+.envelope {
+  position: relative;
+  width: min(360px, 82vw);
+  height: 230px;
+  transform-style: preserve-3d;
+  filter: drop-shadow(0 22px 24px #70553724);
+}
+
+.envelope-back {
+  position: absolute;
+  inset: 0;
+  border: 1px solid #c9ad85;
+  border-radius: 5px;
+  background: linear-gradient(145deg, #f3e5ce, #dfc7a2);
+}
+
+.envelope-front {
+  position: absolute;
+  inset: 0;
+  border-radius: 0 0 5px 5px;
+  background: linear-gradient(145deg, #f7eddc, #e4d0b1);
+  clip-path: polygon(0 0, 50% 55%, 100% 0, 100% 100%, 0 100%);
+  z-index: 4;
+}
+
+.envelope-front::before {
+  position: absolute;
+  inset: 5px;
+  border: 1px solid #ffffff73;
+  content: "";
+  clip-path: polygon(0 0, 50% 55%, 100% 0, 100% 100%, 0 100%);
+}
+
+.envelope-flap {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(160deg, #e8d4b5, #cfb28a);
+  clip-path: polygon(0 0, 100% 0, 50% 65%);
+  transform-origin: top center;
+  backface-visibility: visible;
+  z-index: 5;
+}
+
+.envelope-decoration {
+  position: absolute;
+  bottom: 20px;
+  width: 100%;
+  color: #b28d5c;
+  font-size: 25px;
+  text-align: center;
+}
+
+.wax-seal {
+  position: absolute;
+  z-index: 6;
+  top: 50%;
+  left: 50%;
+  display: flex;
+  width: 59px;
+  height: 59px;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #e8d09d;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #bf9a68, #88613d);
+  box-shadow: 0 4px 12px #80613d55, inset 0 0 0 3px #ffffff20;
+  color: #fff8eb;
+  font-family: Georgia, serif;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.invitation-card {
+  position: absolute;
+  z-index: 2;
+  top: -40px;
+  left: 8%;
+  width: 84%;
+  height: 300px;
+  padding: 10px;
+  background: #fffdf8;
+  box-shadow: 0 8px 24px #92734b30;
+}
+
+.card-border {
+  height: 100%;
+  border: 1px solid #c9a66e;
+  outline: 1px solid #eadcc3;
+  outline-offset: -5px;
+  padding: 18px 8px;
+  color: #66513c;
+  text-align: center;
+}
+
+.card-small {
+  margin-top: 5px;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+.card-border h2 {
+  margin: 5px;
+  font-size: 25px;
+  font-weight: normal;
+  font-style: italic;
+}
+
+.card-and,
+.card-flower,
+.card-divider {
+  color: #bd965c;
+}
+
+.card-and {
+  font-style: italic;
+}
+
+.card-date {
+  color: #a17a4d;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.card-venue {
+  font-size: 10px;
+}
+
+.card-divider {
+  margin: 5px;
+}
+
+.envelope-button {
+  min-height: 52px;
+  margin-top: 58px;
+  padding: 15px 32px;
+  border: 1px solid #b18b5b;
+  border-radius: 3px;
+  background: linear-gradient(135deg, #b99565, #967143);
+  box-shadow: 0 8px 20px #80613d24;
+  color: #fffdf8;
+  font-family: inherit;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+}
+
+.envelope-button:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #a78354, #80613e);
+  box-shadow: 0 12px 24px #80613d35;
+}
+
+.envelope-button:focus-visible {
+  outline: 3px solid #c6a16b;
+  outline-offset: 4px;
+}
+
+@media (max-width: 400px) {
+  .envelope {
+    width: min(320px, 86vw);
+    height: 205px;
+  }
+
+  .invitation-card {
+    height: 280px;
+  }
+
+  .card-border h2 {
+    font-size: 22px;
+  }
+
+  .envelope-button {
+    padding-inline: 22px;
+    letter-spacing: 0.12em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .envelope-button {
+    transition: none;
+  }
+}
