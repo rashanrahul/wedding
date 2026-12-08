@@ -268,6 +268,7 @@ function InvitationPage() {
         >
           <span className="hero-date-label">{t.saveDate}</span>
           <strong className="hero-date-value">{weddingData.displayDate}</strong>
+          <span className="hero-ceremony-time">{t.poruwaCeremony}</span>
         </motion.div>
 
         {/* Bottom ornament */}

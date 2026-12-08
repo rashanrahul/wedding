@@ -283,6 +283,15 @@
   color: #6f5638;
   font-style: italic;
 }
+.hero-ceremony-time {
+  position: relative;
+  z-index: 1;
+  padding-top: 5px;
+  border-top: 1px solid #d4af755c;
+  color: #8b6b3f;
+  font-size: clamp(11px, 2.5vw, 13px);
+  letter-spacing: 0.03em;
+}
 
 /* ── Scroll hint ── */
 .scroll-hint {
