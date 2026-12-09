@@ -421,6 +421,30 @@
   margin-top: 4px;
 }
 
+.footer-shop {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(169, 130, 81, 0.24);
+  width: min(220px, 70vw);
+  color: #7a6a58;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.footer-shop-name {
+  font-weight: 600;
+}
+
+.footer-shop-phone {
+  color: #7a6a58;
+  text-decoration: none;
+  letter-spacing: 0.04em;
+}
+
 /* ═══════════════════════════════════════════════
    RESPONSIVE
 ═══════════════════════════════════════════════ */

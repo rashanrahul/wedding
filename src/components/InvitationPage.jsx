@@ -403,6 +403,12 @@ function InvitationPage() {
         >
           ♥ ♥ ♥
         </motion.span>
+        <div className="footer-shop">
+          <span className="footer-shop-name">Aradhana Invitations</span>
+          <a className="footer-shop-phone" href="tel:+94707937390">
+            +94 70 793 7390
+          </a>
+        </div>
       </motion.footer>
     </div>
   );
