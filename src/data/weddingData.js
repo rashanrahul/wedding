@@ -1,10 +1,10 @@
 
 const weddingData = {
-  bride: "Shasikala",
-  groom: "Goshitha",
+  bride: "Sasara",
+  groom: "Gayan",
 
-  weddingDate: "2027-01-27",
-  displayDate: "27 January 2027",
+  weddingDate: "2027-04-27",
+  displayDate: "27 April 2027",
 
   venue: "Hotel Season Waskaduwa",
 
